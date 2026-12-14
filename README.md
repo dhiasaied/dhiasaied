@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/ticker.svg" width="100%" alt="Angular, React, Three.js, Symfony, Laravel, Node.js, Flutter, Figma, TypeScript, MySQL, Docker, Python"/>
+  <img src="assets/ticker.svg" width="100%" alt="Angular, React.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Bootstrap, Three.js, Sass / SCSS, GSAP, Vite, RxJS, NgRx, Zustand, Node.js, Express.js, Symfony, Spring Boot, LoopBack, PHP, Python, Java, Twig, Doctrine ORM, FastAPI, Flutter, Dart, Firebase, MySQL, SQL Server, SQLite, PostgreSQL, Redis, JSON, WordPress, Themes &amp; Plugins, Wix, Shopify, WooCommerce, Docker, GitLab CI, PHPUnit, PyTorch, OpenCV, LangChain &amp; LangGraph, Claude API, Arduino, C++, Microsoft Word, Microsoft Excel, Microsoft Outlook, Microsoft PowerPoint, PDF, Adobe Photoshop, Canva, Figma, Microsoft Clipchamp"/>
 </p>
 
 <br>
