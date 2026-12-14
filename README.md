@@ -215,7 +215,3 @@
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt="Let's build the one people remember."/>
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dhiasaied&color=E5482C&style=flat-square&label=Sheet%20views" alt="Profile views"/>
-</p>
