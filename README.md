@@ -153,25 +153,9 @@
 
 <br>
 
-<!-- ═══════════════════════════════ 04 LEDGER ═══════════════════════════════ -->
+<!-- ═══════════════════════════════ 04 OPEN CHANNEL ═══════════════════════════════ -->
 
-<img src="assets/section-04.svg" width="100%" alt="04 Ledger"/>
-
-<p align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=dhiasaied&show_icons=true&hide_border=true&border_radius=0&bg_color=EFE9DD&title_color=E5482C&icon_color=E5482C&text_color=16140F&ring_color=E5482C" alt="GitHub stats"/>
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhiasaied&layout=compact&hide_border=true&border_radius=0&bg_color=EFE9DD&title_color=E5482C&text_color=16140F&langs_count=8" alt="Most used languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=dhiasaied&hide_border=true&border_radius=0&background=EFE9DD&ring=E5482C&fire=E5482C&currStreakNum=16140F&sideNums=16140F&currStreakLabel=E5482C&sideLabels=16140F&dates=6B655A&stroke=16140F" alt="Contribution streak"/>
-</p>
-
-
-<br>
-
-<!-- ═══════════════════════════════ 05 OPEN CHANNEL ═══════════════════════════════ -->
-
-<img src="assets/section-05.svg" width="100%" alt="05 Open channel"/>
+<img src="assets/section-04.svg" width="100%" alt="04 Open channel"/>
 
 <table>
 <tr>
