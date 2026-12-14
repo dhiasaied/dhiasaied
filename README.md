@@ -24,7 +24,7 @@
 
 <!-- ═══════════════════════════════ 01 MANIFESTO ═══════════════════════════════ -->
 
-<img src="assets/section-01.svg" width="100%" alt="01 Manifesto"/>
+<img src="assets/section-01.svg" width="100%" loading="lazy" alt="01 Manifesto"/>
 
 > I'm **Dhia Eddine Saied**. I work on both sides of the screen: I draw the product in Figma, then I write the API, the interface and the mobile app that make it real. Lately, a lot of what I ship lives in **three dimensions**, right in the browser.
 
@@ -74,7 +74,7 @@
 
 <!-- ═══════════════════════════════ 02 INSTRUMENTS ═══════════════════════════════ -->
 
-<img src="assets/section-02.svg" width="100%" alt="02 Instruments"/>
+<img src="assets/section-02.svg" width="100%" loading="lazy" alt="02 Instruments"/>
 
 <table>
 <tr>
@@ -141,7 +141,7 @@
 
 <!-- ═══════════════════════════════ 03 METHOD ═══════════════════════════════ -->
 
-<img src="assets/section-03.svg" width="100%" alt="03 Method"/>
+<img src="assets/section-03.svg" width="100%" loading="lazy" alt="03 Method"/>
 
 <p align="center">
   <img src="assets/method.svg" width="100%" alt="Listen, shape, build, ship"/>
@@ -155,7 +155,7 @@
 
 <!-- ═══════════════════════════════ 04 OPEN CHANNEL ═══════════════════════════════ -->
 
-<img src="assets/section-04.svg" width="100%" alt="04 Open channel"/>
+<img src="assets/section-04.svg" width="100%" loading="lazy" alt="04 Open channel"/>
 
 <table>
 <tr>
